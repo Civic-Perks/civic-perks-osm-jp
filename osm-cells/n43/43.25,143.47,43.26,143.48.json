@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.25,"west":143.47,"north":43.26,"east":143.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4326458893",43.25151,143.47987,"","amenity/vending_machine"],["way/1027235047",43.25189,143.47963,"","leisure/garden"]]}

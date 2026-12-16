@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":37.55,"west":140.99,"north":37.56,"east":141},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4151200071",37.55769,140.99392,"","amenity/place_of_worship"],["way/104164016",37.55938,140.99222,"小高変電所","power/substation"]]}

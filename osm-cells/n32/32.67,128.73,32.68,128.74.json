@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.67,"west":128.73,"north":32.68,"east":128.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1423798241",32.67384,128.73056,"二本楠郵便局","amenity/post_office"],["way/1515324610",32.67384,128.73337,"二本楠変電所","power/substation"]]}

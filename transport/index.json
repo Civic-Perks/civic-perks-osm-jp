@@ -1,0 +1,346 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "JP",
+  "name": "Japan"
+ },
+ "at": "2026-12-16T07:24:00Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 244311,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 6991,
+   "bytes": 899734,
+   "south": 24.0673,
+   "north": 32.6872
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 6958,
+   "bytes": 899800,
+   "south": 32.6882,
+   "north": 33.1693
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 8669,
+   "bytes": 899781,
+   "south": 33.1693,
+   "north": 33.8431
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 7661,
+   "bytes": 899776,
+   "south": 33.8431,
+   "north": 34.2712
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 6125,
+   "bytes": 899830,
+   "south": 34.2712,
+   "north": 34.3933
+  },
+  {
+   "file": "transport/stops/part-0006.json",
+   "count": 5747,
+   "bytes": 899755,
+   "south": 34.3932,
+   "north": 34.4742
+  },
+  {
+   "file": "transport/stops/part-0007.json",
+   "count": 6935,
+   "bytes": 899825,
+   "south": 34.4741,
+   "north": 34.6122
+  },
+  {
+   "file": "transport/stops/part-0008.json",
+   "count": 7476,
+   "bytes": 899766,
+   "south": 34.6121,
+   "north": 34.6851
+  },
+  {
+   "file": "transport/stops/part-0009.json",
+   "count": 7250,
+   "bytes": 899796,
+   "south": 34.685,
+   "north": 34.7398
+  },
+  {
+   "file": "transport/stops/part-0010.json",
+   "count": 7088,
+   "bytes": 899842,
+   "south": 34.7397,
+   "north": 34.8064
+  },
+  {
+   "file": "transport/stops/part-0011.json",
+   "count": 6987,
+   "bytes": 899776,
+   "south": 34.8063,
+   "north": 34.882
+  },
+  {
+   "file": "transport/stops/part-0012.json",
+   "count": 7268,
+   "bytes": 899812,
+   "south": 34.882,
+   "north": 34.9847
+  },
+  {
+   "file": "transport/stops/part-0013.json",
+   "count": 6731,
+   "bytes": 899783,
+   "south": 34.9846,
+   "north": 35.0806
+  },
+  {
+   "file": "transport/stops/part-0014.json",
+   "count": 6979,
+   "bytes": 899812,
+   "south": 35.0805,
+   "north": 35.1653
+  },
+  {
+   "file": "transport/stops/part-0015.json",
+   "count": 6996,
+   "bytes": 899753,
+   "south": 35.1653,
+   "north": 35.2815
+  },
+  {
+   "file": "transport/stops/part-0016.json",
+   "count": 7909,
+   "bytes": 899753,
+   "south": 35.2814,
+   "north": 35.3885
+  },
+  {
+   "file": "transport/stops/part-0017.json",
+   "count": 6842,
+   "bytes": 899737,
+   "south": 35.3884,
+   "north": 35.4658
+  },
+  {
+   "file": "transport/stops/part-0018.json",
+   "count": 7194,
+   "bytes": 899852,
+   "south": 35.4657,
+   "north": 35.5368
+  },
+  {
+   "file": "transport/stops/part-0019.json",
+   "count": 6580,
+   "bytes": 899759,
+   "south": 35.5367,
+   "north": 35.5955
+  },
+  {
+   "file": "transport/stops/part-0020.json",
+   "count": 6895,
+   "bytes": 899792,
+   "south": 35.5954,
+   "north": 35.6459
+  },
+  {
+   "file": "transport/stops/part-0021.json",
+   "count": 7007,
+   "bytes": 899841,
+   "south": 35.6459,
+   "north": 35.6836
+  },
+  {
+   "file": "transport/stops/part-0022.json",
+   "count": 6980,
+   "bytes": 899740,
+   "south": 35.6835,
+   "north": 35.7162
+  },
+  {
+   "file": "transport/stops/part-0023.json",
+   "count": 7019,
+   "bytes": 899733,
+   "south": 35.7161,
+   "north": 35.7623
+  },
+  {
+   "file": "transport/stops/part-0024.json",
+   "count": 6579,
+   "bytes": 899872,
+   "south": 35.7622,
+   "north": 35.8167
+  },
+  {
+   "file": "transport/stops/part-0025.json",
+   "count": 6404,
+   "bytes": 899779,
+   "south": 35.8166,
+   "north": 35.8871
+  },
+  {
+   "file": "transport/stops/part-0026.json",
+   "count": 6454,
+   "bytes": 899793,
+   "south": 35.887,
+   "north": 35.9948
+  },
+  {
+   "file": "transport/stops/part-0027.json",
+   "count": 6941,
+   "bytes": 899790,
+   "south": 35.9947,
+   "north": 36.204
+  },
+  {
+   "file": "transport/stops/part-0028.json",
+   "count": 6668,
+   "bytes": 899762,
+   "south": 36.204,
+   "north": 36.3851
+  },
+  {
+   "file": "transport/stops/part-0029.json",
+   "count": 6416,
+   "bytes": 899840,
+   "south": 36.385,
+   "north": 36.5735
+  },
+  {
+   "file": "transport/stops/part-0030.json",
+   "count": 6716,
+   "bytes": 899794,
+   "south": 36.5735,
+   "north": 36.8703
+  },
+  {
+   "file": "transport/stops/part-0031.json",
+   "count": 7581,
+   "bytes": 899761,
+   "south": 36.8702,
+   "north": 38.0024
+  },
+  {
+   "file": "transport/stops/part-0032.json",
+   "count": 6740,
+   "bytes": 899731,
+   "south": 38.0023,
+   "north": 38.9083
+  },
+  {
+   "file": "transport/stops/part-0033.json",
+   "count": 7508,
+   "bytes": 899867,
+   "south": 38.9083,
+   "north": 40.8842
+  },
+  {
+   "file": "transport/stops/part-0034.json",
+   "count": 6685,
+   "bytes": 899800,
+   "south": 40.8842,
+   "north": 43.072
+  },
+  {
+   "file": "transport/stops/part-0035.json",
+   "count": 5710,
+   "bytes": 899831,
+   "south": 43.0719,
+   "north": 43.8027
+  },
+  {
+   "file": "transport/stops/part-0036.json",
+   "count": 1622,
+   "bytes": 204013,
+   "south": 43.8027,
+   "north": 46.6206
+  }
+ ],
+ "bytes": 31696681,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 17243,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1221,
+    "bytes": 900076
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 1242,
+    "bytes": 900713
+   },
+   {
+    "file": "transport/routes/part-0003.json",
+    "count": 1167,
+    "bytes": 900461
+   },
+   {
+    "file": "transport/routes/part-0004.json",
+    "count": 1125,
+    "bytes": 899779
+   },
+   {
+    "file": "transport/routes/part-0005.json",
+    "count": 1096,
+    "bytes": 900929
+   },
+   {
+    "file": "transport/routes/part-0006.json",
+    "count": 1117,
+    "bytes": 900790
+   },
+   {
+    "file": "transport/routes/part-0007.json",
+    "count": 1265,
+    "bytes": 900627
+   },
+   {
+    "file": "transport/routes/part-0008.json",
+    "count": 1329,
+    "bytes": 900179
+   },
+   {
+    "file": "transport/routes/part-0009.json",
+    "count": 1349,
+    "bytes": 900294
+   },
+   {
+    "file": "transport/routes/part-0010.json",
+    "count": 1416,
+    "bytes": 900063
+   },
+   {
+    "file": "transport/routes/part-0011.json",
+    "count": 1300,
+    "bytes": 899844
+   },
+   {
+    "file": "transport/routes/part-0012.json",
+    "count": 1454,
+    "bytes": 899926
+   },
+   {
+    "file": "transport/routes/part-0013.json",
+    "count": 1501,
+    "bytes": 899966
+   },
+   {
+    "file": "transport/routes/part-0014.json",
+    "count": 661,
+    "bytes": 391514
+   }
+  ],
+  "bytes": 12095161,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

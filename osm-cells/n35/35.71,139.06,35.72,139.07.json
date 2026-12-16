@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.71,"west":139.06,"north":35.72,"east":139.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/947800282",35.71675,139.06752,"数馬ヘリポート","aeroway/helipad"],["node/2274909028",35.71997,139.06577,"数馬下","highway/bus_stop"]]}

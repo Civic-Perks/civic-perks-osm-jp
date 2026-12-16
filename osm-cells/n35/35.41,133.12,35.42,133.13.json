@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.41,"west":133.12,"north":35.42,"east":133.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1069609998",35.41412,133.12054,"内馬公会堂","amenity/community_centre"],["node/10119859350",35.41476,133.12291,"内馬集会所","highway/bus_stop"]]}

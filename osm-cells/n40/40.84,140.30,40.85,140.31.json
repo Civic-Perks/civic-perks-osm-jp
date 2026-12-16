@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.84,"west":140.3,"north":40.85,"east":140.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10779620362",40.84221,140.30599,"住宅前","highway/bus_stop"],["way/1527904278",40.84678,140.3001,"","amenity/parking"]]}

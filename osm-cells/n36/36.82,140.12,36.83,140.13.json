@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.82,"west":140.12,"north":36.83,"east":140.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/377817251",36.82656,140.12138,"大田原市立湯津上小学校","amenity/school"],["node/3812169449",36.82691,140.12231,"湯津上小学校入口","highway/bus_stop"]]}

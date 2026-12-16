@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.84,"west":140.64,"north":41.85,"east":140.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5983263617",41.84011,140.64031,"","man_made/tower"],["way/617661624",41.84209,140.64428,"JR北海道 新函館変電所","power/substation"]]}

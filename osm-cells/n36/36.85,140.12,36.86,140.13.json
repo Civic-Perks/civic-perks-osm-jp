@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.85,"west":140.12,"north":36.86,"east":140.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3812156739",36.85977,140.12089,"田町ロータリー","highway/bus_stop"],["way/377816242",36.85994,140.12156,"那須信用組合 黒羽支店","amenity/bank"]]}

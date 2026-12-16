@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.35,"west":134.69,"north":35.36,"east":134.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1122826786",35.35099,134.69772,"","public_transport/platform"],["node/10269032225",35.35129,134.69878,"中村上","highway/bus_stop"]]}

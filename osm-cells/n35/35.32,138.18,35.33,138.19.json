@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.32,"west":138.18,"north":35.33,"east":138.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1210028679",35.32025,138.18403,"畑薙第一水力発電所","power/generator"],["way/671752022",35.32142,138.18358,"畑薙第一ダム","waterway/dam"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.93,"west":129.59,"north":32.94,"east":129.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/220707456",32.93327,129.59993,"松島変電所","power/substation"],["way/220707452",32.93787,129.5976,"松島火力発電所","landuse/industrial"]]}

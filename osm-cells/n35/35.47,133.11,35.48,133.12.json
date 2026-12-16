@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.47,"west":133.11,"north":35.48,"east":133.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/317511904",35.47039,133.11599,"北松江変電所","power/substation"],["node/10084040896",35.47662,133.11114,"一の原","highway/bus_stop"]]}

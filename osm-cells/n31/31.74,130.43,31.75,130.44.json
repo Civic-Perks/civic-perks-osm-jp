@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.74,"west":130.43,"north":31.75,"east":130.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12761993454",31.74787,130.43987,"","man_made/telescope"],["way/1378297755",31.7479,130.43991,"国立天文台VERA入来観測局","man_made/observatory"]]}

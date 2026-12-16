@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.25,"west":129.06,"north":33.26,"east":129.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9551633373",33.25145,129.06478,"","amenity/ferry_terminal"],["way/130961445",33.25274,129.06561,"小島","natural/coastline"]]}

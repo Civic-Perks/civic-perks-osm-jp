@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.86,"west":136.85,"north":35.87,"east":136.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/690643913",35.86715,136.85397,"","public_transport/platform"],["node/7099151476",35.86856,136.85901,"大島","public_transport/station"]]}

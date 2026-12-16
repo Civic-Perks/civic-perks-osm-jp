@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.21,"west":131.69,"north":33.22,"east":131.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1423861173",33.21147,131.69007,"下徳丸郵便局","amenity/post_office"],["node/1650325687",33.21202,131.69024,"関門三差路","highway/traffic_signals"]]}

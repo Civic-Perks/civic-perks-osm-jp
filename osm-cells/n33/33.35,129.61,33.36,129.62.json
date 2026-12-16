@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.35,"west":129.61,"north":33.36,"east":129.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/270858651",33.35572,129.61095,"中田平","public_transport/station"],["way/1323738471",33.3558,129.61124,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":30.45,"west":130.24,"north":30.46,"east":130.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3555406953",30.45459,130.24775,"湯向温泉","amenity/public_bath"],["way/131098052",30.45856,130.24913,"湯向北小島","natural/coastline"]]}

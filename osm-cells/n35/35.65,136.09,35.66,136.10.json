@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.65,"west":136.09,"north":35.66,"east":136.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/799255599",35.65896,136.09058,"伊佐々別神社","building/yes"],["node/3969615827",35.6591,136.09874,"左側通行が右側通行に変わる区間の始まり","highway/milestone"]]}

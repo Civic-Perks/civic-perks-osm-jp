@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.85,"west":137.89,"north":36.86,"east":137.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13415043297",36.85845,137.89198,"黒部川電力 北小谷発電所","power/generator"],["way/629201668",36.8592,137.89142,"デンカ 大網発電所 取水堰堤","building/yes"]]}

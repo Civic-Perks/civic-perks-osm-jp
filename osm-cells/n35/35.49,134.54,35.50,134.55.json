@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.49,"west":134.54,"north":35.5,"east":134.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10264286801",35.49201,134.54209,"熊波","highway/bus_stop"],["way/1122221119",35.49759,134.54582,"","public_transport/platform"]]}

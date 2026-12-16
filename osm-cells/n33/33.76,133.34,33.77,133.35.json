@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.76,"west":133.34,"north":33.77,"east":133.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1210028280",33.76117,133.34639,"本川水力発電所","power/generator"],["way/1037463614",33.76568,133.34213,"本川変電所","power/substation"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.05,"west":143.08,"north":42.06,"east":143.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11849477655",42.05461,143.08387,"","emergency/water_tank"],["way/1276694530",42.05667,143.08018,"近浦","highway/bus_stop"]]}

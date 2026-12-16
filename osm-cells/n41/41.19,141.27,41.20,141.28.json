@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.19,"west":141.27,"north":41.2,"east":141.28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/264222152",41.19161,141.27917,"近川","public_transport/station"],["way/715632869",41.19966,141.27596,"近川変電所","power/substation"]]}

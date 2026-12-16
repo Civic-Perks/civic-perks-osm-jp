@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.14,"west":134.2,"north":35.15,"east":134.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/633781771",35.14682,134.2074,"東屋","amenity/shelter"],["way/633552226",35.14705,134.20003,"EV充電スタンド","amenity/charging_station"]]}

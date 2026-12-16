@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.89,"west":142.52,"north":42.9,"east":142.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7921051587",42.89319,142.52023,"自衛隊入口","highway/bus_stop"],["way/1242297230",42.89719,142.52238,"","aeroway/helipad"]]}

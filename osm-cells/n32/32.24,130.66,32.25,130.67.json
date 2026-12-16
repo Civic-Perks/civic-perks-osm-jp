@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.24,"west":130.66,"north":32.25,"east":130.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1066489208",32.24358,130.66722,"","public_transport/platform"],["node/265909633",32.24366,130.66748,"那良口","public_transport/station"]]}

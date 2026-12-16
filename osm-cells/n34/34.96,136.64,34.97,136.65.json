@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.96,"west":136.64,"north":34.97,"east":136.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1210028315",34.96085,136.6459,"四日市霞火力発電所","power/generator"],["way/428916852",34.9669,136.64311,"四日市南警察署本町警備派出所","amenity/police"]]}

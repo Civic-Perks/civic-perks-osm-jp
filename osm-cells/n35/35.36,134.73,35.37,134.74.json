@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.36,"west":134.73,"north":35.37,"east":134.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1122826784",35.36068,134.73304,"","public_transport/platform"],["node/1726179119",35.36797,134.73601,"玉見","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.48,"west":136.76,"north":36.49,"east":136.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1565413634",36.48848,136.76767,"","amenity/public_bath"],["node/5045980098",36.48866,136.7666,"","emergency/fire_hydrant"]]}

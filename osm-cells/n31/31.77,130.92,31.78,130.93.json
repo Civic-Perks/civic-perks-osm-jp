@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.77,"west":130.92,"north":31.78,"east":130.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/265849213",31.77276,130.92497,"大隅大川原","public_transport/station"],["way/734410957",31.77277,130.92524,"","public_transport/platform"]]}

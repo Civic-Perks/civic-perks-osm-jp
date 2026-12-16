@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.19,"west":135.82,"north":34.2,"east":135.83},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1423056814",34.19499,135.82184,"和田郵便局","amenity/post_office"],["way/560702820",34.19608,135.82232,"関西電力和田発電所","landuse/industrial"]]}

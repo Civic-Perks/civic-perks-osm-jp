@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.18,"west":136.24,"north":36.19,"east":136.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12357034398",36.18302,136.24029,"京福バス 北長屋","highway/bus_stop"],["way/1449377799",36.18827,136.24209,"福井新幹線保線区あわら除雪基地","landuse/railway"]]}

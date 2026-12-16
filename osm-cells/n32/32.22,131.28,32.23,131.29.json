@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":32.22,"west":131.28,"north":32.23,"east":131.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1271871087",32.22062,131.28334,"東米良診療所","amenity/doctors"],["node/11810728313",32.22078,131.28314,"診療所前","highway/bus_stop"]]}

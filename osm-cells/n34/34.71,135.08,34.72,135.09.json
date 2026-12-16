@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.71,"west":135.08,"north":34.72,"east":135.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/185032690",34.71122,135.08653,"西神戸変電所","power/substation"],["node/9955033907",34.71143,135.08999,"変電所前","highway/bus_stop"]]}

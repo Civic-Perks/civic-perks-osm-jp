@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.99,"west":135.17,"north":34,"east":135.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4665190052",33.99816,135.17514,"広川明神山太陽光発電所","power/generator"],["way/504393449",33.99849,135.17626,"広川明神山風力発電所","power/substation"]]}

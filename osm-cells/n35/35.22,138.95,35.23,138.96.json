@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.22,"west":138.95,"north":35.23,"east":138.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8218150424",35.22234,138.9508,"深良川第一発電所","power/generator"],["way/202490125",35.22711,138.95379,"北駿変電所","power/substation"]]}

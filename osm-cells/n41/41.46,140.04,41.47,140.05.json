@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.46,"west":140.04,"north":41.47,"east":140.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1274798532",41.46604,140.04026,"","amenity/parking"],["node/1924844693",41.46629,140.04054,"GNSS電子基準点(松前)","man_made/survey_point"]]}

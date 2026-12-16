@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.36,"west":134.63,"north":35.37,"east":134.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10266747526",35.36836,134.63126,"上吉井","highway/bus_stop"],["way/1122599645",35.36912,134.63277,"","public_transport/platform"]]}

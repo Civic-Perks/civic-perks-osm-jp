@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.38,"west":133.02,"north":35.39,"east":133.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10123046012",35.38857,133.02158,"大向","highway/bus_stop"],["way/1094463781",35.38997,133.02255,"","amenity/place_of_worship"]]}
