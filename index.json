@@ -4,7 +4,7 @@
   "iso": "JP",
   "name": "Japan"
  },
- "at": "2026-12-16T07:24:00Z",
+ "at": "2026-12-17T06:33:13Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -2222,7 +2222,7 @@
  },
  "transport": {
   "schema": "civic-perks.osm-transport/country/1",
-  "at": "2026-12-16T07:24:00Z",
+  "at": "2026-12-17T06:33:13Z",
   "count": 244311,
   "routes": 17243,
   "parts": 36,
